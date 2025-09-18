@@ -27,7 +27,7 @@ curl -sSL https://install.python-poetry.org | python3 -
 poetry install --no-root
 ```
 
-4. **Utiliser le notebook python (fichier .ipynb) dans un navigateur**
+4. **Utiliser le notebook python dans un navigateur**
 
 ```bash
 jupyter lab notebook.ipynb
