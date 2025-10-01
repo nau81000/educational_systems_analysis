@@ -6,6 +6,13 @@ Ce projet analyse un jeu de données issu de la Banque Mondiale et propose une l
 
 - python3
 
+## Structure principale du projet
+
+```
+├── notebook.ipynb           # Notebook python contenant l'analyse
+├── results.pdf              # Résultats d'analyse
+```
+
 ## Installation
 
 1. **Cloner le dépôt**
